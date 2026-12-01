@@ -8,6 +8,8 @@ Haber içeriklerinin düz metin (`True`) veya HTML (`False`) formatında yüklen
 
 HTML etiketleri ve sayfa yapısı üzerinde ayrıca işlem yapılması gereken senaryolarda `False` değeri daha uygun olabilir.
 
+---
+
 #### `nlp: bool = True`
 
 Haber içerikleri üzerinde özet çıkarma ve anahtar kelime belirleme gibi doğal dil işleme işlemlerinin uygulanmasını sağlar.
@@ -15,6 +17,8 @@ Haber içerikleri üzerinde özet çıkarma ve anahtar kelime belirleme gibi do�
 `True` değeri, haberlerin özet ve anahtar kelime gibi ek bilgilerinin de elde edilmesini sağlayarak içeriklerin analiz edilmesini kolaylaştırır.
 
 Ek NLP işlemleri işlem süresini ve kaynak tüketimini artırabilir; ayrıca ilgili NLP bağımlılıklarının kurulu olmasını gerektirebilir.
+
+---
 
 #### `continue_on_failure: bool = True`
 
@@ -24,6 +28,8 @@ Bir haber URL'sinin yüklenmesi başarısız olduğunda diğer URL'lerin işlenm
 
 Bu ayar etkin olduğunda başarısız URL'ler nedeniyle bazı haberlerin yüklenemediği fark edilmeyebilir; bu nedenle hata kayıtlarının ayrıca takip edilmesi gerekir.
 
+---
+
 #### `show_progress_bar: bool = True`
 
 Haber URL'leri yüklenirken işlem ilerlemesini gösteren bir `tqdm` ilerleme çubuğunun görüntülenmesini sağlar.
@@ -31,6 +37,8 @@ Haber URL'leri yüklenirken işlem ilerlemesini gösteren bir `tqdm` ilerleme ç
 `True` değeri, özellikle çok sayıda haber URL'sinin işlendiği uzun süren görevlerde işlemin mevcut durumunu takip etmeyi kolaylaştırır.
 
 Bu özelliğin kullanılabilmesi için `tqdm` paketinin kurulu olması gerekir.
+
+---
 
 #### `newspaper_kwargs`
 
